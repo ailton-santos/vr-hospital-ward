@@ -9,7 +9,7 @@
 
 <br>
 
-<img src="VR_Hosp.png" alt="VR Hospital Ward Preview" width="750" />
+<img src="Screenshot_2w26.png" alt="VR Hospital Ward Preview" width="750" />
 
 </div>
 
@@ -40,6 +40,8 @@ VR_Hosp/
 │   ├── Hospital/             # Hospital ward meshes, materials, medical equipment, and props
 │   ├── Main.umap             # Primary hospital ward simulation level
 │   └── Main_BuiltData.uasset # Precomputed lighting and level build data
+├── Screenshot_2w26.png       # Main viewport preview image
+├── VR_Hosp.png               # Secondary environment capture
 ├── VR_Hosp.uproject          # Unreal Engine 5.9 project descriptor
 └── .gitignore                # Excludes DerivedDataCache, Intermediate, Saved, and Binaries
 ```
@@ -80,5 +82,3 @@ VR_Hosp/
 - [ ] Add interactive Blueprint handlers for bedside medical device operation
 - [ ] Implement guided clinical training scenarios and ergonomic assessment checkpoints
 - [ ] Package standalone OpenXR build for Meta Quest
-
----
