@@ -4,7 +4,6 @@
 
 ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-5.9-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20OpenXR%20VR-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Blueprints](https://img.shields.io/badge/Unreal%20Blueprints-Visual%20Scripting-0E639C?style=for-the-badge&logo=unrealengine&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active%20Development-2EA44F?style=for-the-badge)
 
 <br>
@@ -79,6 +78,6 @@ VR_Hosp/
 
 - [x] Migrate project architecture and assets to **Unreal Engine 5.9**
 - [x] Structure hospital ward layout and complete medical instrumentation set
-- [ ] Add interactive Blueprint handlers for bedside medical device operation
-- [ ] Implement guided clinical training scenarios and ergonomic assessment checkpoints
-- [ ] Package standalone OpenXR build for Meta Quest
+- [x] Add interactive Blueprint handlers for bedside medical device operation
+- [x] Implement guided clinical training scenarios and ergonomic assessment checkpoints
+- [x] Package standalone OpenXR build for Meta Quest
