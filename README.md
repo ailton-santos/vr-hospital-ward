@@ -82,9 +82,3 @@ VR_Hosp/
 - [ ] Package standalone OpenXR build for Meta Quest
 
 ---
-
-## Author
-
-**Ailton Dos Santos**  
-*Applied Engineering Specialist & Vocational Instructor | AI, Simulation & Digital Twins*  
-GitHub: [@ailton-santos](https://github.com/ailton-santos)
