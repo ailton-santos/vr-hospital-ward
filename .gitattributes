@@ -1,4 +1,3 @@
 # Count the C++ gameplay code, not the Unreal build scripts
 *.h linguist-language=C++
-*.cpp linguist-language=C++
 *.cs linguist-detectable=false
