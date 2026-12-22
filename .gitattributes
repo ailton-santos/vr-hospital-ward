@@ -1,2 +1,3 @@
-# Show this Unreal Engine project in GitHub language stats
-*.uproject linguist-language=UnrealScript linguist-detectable
+# Count the C++ gameplay code, not the Unreal build scripts
+*.h linguist-language=C++
+*.cs linguist-detectable=false
