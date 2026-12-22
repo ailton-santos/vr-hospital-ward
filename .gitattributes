@@ -1,0 +1,2 @@
+# Show this Unreal Engine project in GitHub language stats
+*.uproject linguist-language=UnrealScript linguist-detectable
